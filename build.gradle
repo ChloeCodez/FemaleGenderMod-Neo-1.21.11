@@ -1,0 +1,50 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+version = '5.0.0-beta.4-backport.3'
+group = 'com.wildfiregender.main'
+base.archivesName = 'Female-Gender-Mod-NeoForge-1.21.11'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = '21.11.45'
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+    mods { female_gender_mod { sourceSet sourceSets.main } }
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding='UTF-8'
+    options.compilerArgs.addAll(['-Xmaxerrs','500'])
+}
+jar { from 'LICENSE', 'COPYING', 'NOTICE.md' }
+processResources { exclude '*.accesswidener' }
+
+if (providers.gradleProperty('smoke').isPresent()) {
+    sourceSets {
+        smoke {
+            compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        }
+    }
+    tasks.register('smokeJar', Jar) {
+        from sourceSets.smoke.output
+        archiveFileName = 'fgm-checks.jar'
+        destinationDirectory = file('build/checks')
+    }
+    tasks.register('exportRuns') {
+        dependsOn 'prepareClientRun', 'prepareServerRun', 'jar', 'smokeJar'
+        doLast {
+            ['client','server'].each { name ->
+                def run = tasks.named('run' + name.capitalize()).get()
+                def cp = run.classpathProvider.files.findAll { !sourceSets.main.output.files.contains(it) && !it.name.startsWith('DevLaunch-') }
+                file("build/"+name+".json").text = groovy.json.JsonOutput.toJson([java:run.javaLauncher.get().executablePath.asFile.absolutePath, cp:cp.collect {it.absolutePath}])
+            }
+        }
+    }
+    neoForge.runs.client {
+        gameDirectory = file('run/client')
+        programArguments.addAll '--quickPlaySingleplayer', 'FGM-Test'
+    }
+    neoForge.runs.server { gameDirectory = file('run/server') }
+}

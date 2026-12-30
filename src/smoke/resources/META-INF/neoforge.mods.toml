@@ -1,0 +1,9 @@
+license="LGPL-3.0"
+[[mods]]
+modId="fgm_checks"
+version="1"
+displayName="FGM Test Fixture"
+[[dependencies.fgm_checks]]
+modId="female_gender_mod"
+type="required"
+ordering="AFTER"

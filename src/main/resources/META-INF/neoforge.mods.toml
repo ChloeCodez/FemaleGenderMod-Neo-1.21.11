@@ -1,0 +1,27 @@
+license = "LGPL-3.0"
+issueTrackerURL = "https://github.com/FemaleGenderMod/FemaleGenderMod"
+
+[[mods]]
+    modId = "female_gender_mod"
+    version = "5.0.0-beta.4-backport.3"
+    displayName = "Female Gender Mod"
+    displayURL = "https://www.curseforge.com/minecraft/mc-mods/female-gender-neoforge"
+    logoFile = "assets/female_gender_mod/icon.png"
+    bannerFile = "assets/female_gender_mod/banner.png"
+    authors = "WildfireRomeo, celeste, pupnewfster"
+    credits = "Arcti_cc, BluelightAmelia, diademiemi, IzzyBizzy45, Kichura, PinguinLars, Powerless001, Crosby"
+    description = "Adds extra customization options to the player model by adding breasts for a more feminine appearance"
+
+[[mixins]]
+    config = "female_gender_mod.mixins.json"
+
+[[dependencies.female_gender_mod]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[1.21.11]"
+    side = "BOTH"
+[[dependencies.female_gender_mod]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.11.45,)"
+    side = "BOTH"

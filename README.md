@@ -1,93 +1,40 @@
-<div align="center">
+# Female Gender Mod for NeoForge 1.21.11
 
-![Mod Banner](https://i.imgur.com/WLCTnCK.png)
+Unofficial standalone backport of the upstream 5.0.0 Beta 4 development snapshot. See [NOTICE.md](NOTICE.md) for the source revision and changes. This project has no MFQM dependency or integration.
 
-# Female Gender Mod
+## AI Disclosure
 
-![Cloud sync player count badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwfgm.celestialfault.dev%2Fstats&query=synced_users&label=Cloud%20synced%20players)
+I use AI only to help me write, debug and maintain the code for this fork. I believe creative work belongs in human hands, and I won’t use AI for art, textures, animations or any other creative work.
 
-</div>
+I’m responsible for what I release. Before every release, I’ll personally review and test everything that goes into it.
 
-This mod adds extra customization options to the player model by adding breasts for a more feminine appearance.
+**This isn’t AI slop. This is tool-assisted coding.**
 
-This mod is primarily client-sided, but your settings will also be automatically synced with other connected players
-if the mod is also installed on the server.
+— ChloeCodez
+## Play
 
-The mod also features cloud sync support (as of 4.0 on 1.21.2+) to allow for syncing your customization settings
-to other players on servers that don't have the mod installed.
+Use Minecraft Java 1.21.11 with NeoForge 21.11.45 and Java 21. Put the Female-Gender-Mod-NeoForge JAR in the instance mods folder. Use just one FGM build in that instance. Press H in a world to open the mod. Backport 3 opens the wardrobe directly. Replace the previous FGM JAR before launching.
 
-## Default Controls
-H - Open Customization Settings
+## Skin editor
 
-[Pre 1.21.6] G - Open Customization Settings
+Backport 3 uses the same skin coordinates as the player model. Each skin pixel fills a whole number of GUI pixels. Only the active body or jacket layout shows face labels. Hover for the name and coordinates of small faces. Left-click a face to select it and right-click a face to clear the selection. Existing UV maps are unchanged.
 
-## License
+## Where your settings go
 
-The Female Gender Mod is licensed under the GNU LGPLv3, a free and open-source license. For more information,
-please see the [license file](./LICENSE).
+Character settings remain in the existing local profile files. On multiplayer servers running a compatible FGM build, normal Minecraft packets can still share character settings with the server and other players. On servers without FGM, this fork has no cloud fallback.
 
-## Frequently Asked Questions
+This fork no longer authenticates to the upstream cloud service, uploads or fetches profiles, or requests a remote contributor list. It does not change any profile already stored by the official service. The credits use the bundled contributor list. Normal Minecraft skin loading is unaffected.
 
-<details>
-<summary>1) Can you include a male bulge?</summary>
+## Build
 
-This mod is centered around female characters, so a male bulge won't be added.
+Use the included Gradle wrapper with JDK 21. On Windows run `gradlew.bat build`. On Linux or macOS run `./gradlew build`. The installable mod is in build/libs. The source for the separate smoke-test fixture is excluded from the mod.
 
-</details>
+## Verify the installed JAR
 
-<details>
-<summary>2) If I were to play on a realm with my friends, and we all used this mod, would they see my character with my settings?</summary>
+With Python 3 and a graphical desktop available, run `gradlew.bat build exportRuns -Psmoke` first. Read the [Minecraft EULA](https://aka.ms/MinecraftEULA). Only if you agree, run `python check.py --accept-eula`. It creates a new temporary instance under build, starts a loopback-only dedicated server with the EULA accepted, then opens a graphical client using a fresh copy of the generated world metadata. The optional test fixture under build/checks automates that instance only. Never install the test fixture in a normal game.
 
-If everyone has **Cloud Sync** enabled, then yes. There is a delay in updating gender settings though, for performance reasons. We are going to actively monitor it to see if we can reduce or even possibly remove the delay in the future.
+The checks cover dedicated startup and shutdown, client world entry, configuration save and reload, third-person rendering, wardrobe, character customization and texture editor screenshots. The editor tests exercise pixel boundaries, face selection and clearing at GUI scales 2 and 1 in the default 854 × 480 test window. They use a development account. They do not validate two-player sync, full armor compatibility or third-party mods.
 
-</details>
+## Credits
 
-<details>
-<summary>3) What about adding female butts?</summary>
-
-No.
-
-</details>
-
-<details>
-<summary>4) Any plans for additional breast models?</summary>
-
-~~Yeah, I might introduce more breast models down the line. It's on the to-do list but not a top priority. Suggestions for unique ideas are welcome, as long as they're original and don't overlap with other mods.~~
-This isn't planned anymore, though isn't entirely off the table.
-
-</details>
-
-<details>
-<summary>5) Can we have larger breasts?</summary>
-
-Nope. Stop asking. It isn't happening.
-
-</details>
-
-<details>
-<summary>6) Will you port to past versions?</summary>
-
-I am not providing support for past versions of Minecraft. The mod will only be developed on the most recent version of the game.
-
-</details>
-
-<details>
-<summary>7) Is this mod compatible with Minecraft: Bedrock Edition (Mobile)?</summary>
-
-Female Gender Mod is not available for Bedrock Edition and there are no plans to support it. However, [Female Player Appearance](https://zazakrizpycreations.blogspot.com/2026/09/FemalePlayerAppearance.html) offers a very similar character model for Bedrock Edition players.
-
-</details>
-
-<details>
-<summary>8) Why when I press 'H' ('G' in versions before 1.21.6) it opens the customization screen, and not the player list?</summary>
-
-The option to edit other players' characters has been removed and will not be re-added. Modifying other players' characters without their consent is not recommended, and many people found it wrong to be able to do that. It was never intended to be a feature, it was just inherited from the UI design.
-
-</details>
-
-<details>
-<summary>9) Could you change the player model's height or give it more curvy looking hips?</summary>
-
-No, I don't want to edit the base game features. The breast model is an added layer to the default model. If I were to do a waist/torso thing, it would be editing the player model. It would also probably break compatibility with a lot more mods as well.
-
-</details>
+[Female Gender Mod](https://github.com/FemaleGenderMod/FemaleGenderMod) by WildfireRomeo, celeste, pupnewfster and contributors. See LICENSE, COPYING, NOTICE.md and the resource credits under src/main/resources/assets/female_gender_mod.

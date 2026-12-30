@@ -1,0 +1,78 @@
+{
+    "key.category.female_gender_mod.generic": "Za Feminine Gender Mod",
+    "toast.female_gender_mod.get_started": "Push ze '%s' barrel to get goin!",
+
+    "female_gender_mod.player_list.title": "Feminine Menu!!!",
+    "female_gender_mod.player_list.settings_button": "Tit Wrench",
+    "female_gender_mod.player_list.sync_status": "Obtain ze tit info",
+    "female_gender_mod.player_list.state.loading": "Obtainin' tit info...",
+    "female_gender_mod.player_list.state.synced": "Fellow Pirate Analyze!",
+    "female_gender_mod.player_list.bounce_multiplier": "Tit Boing-Boing Multiplaiah!: %sx",
+    "female_gender_mod.player_list.breast_momentum": "Tit speed!: %s%%",
+    "female_gender_mod.player_list.female_sounds": "Feminine Grunts: %s",
+    "female_gender_mod.wardrobe.players_using_mod": "Fellow mateys using ze mod:",
+
+    "female_gender_mod.always_show_list": "Show me ze tit mateys: %s",
+    "female_gender_mod.always_show_list.mod_ui_only": "On zis canvas",
+    "female_gender_mod.always_show_list.mod_ui_only.tooltip": "Ze analyzed matey list vill only show on zis canvas!",
+    "female_gender_mod.always_show_list.tab_list_open": "Matey list",
+    "female_gender_mod.always_show_list.tab_list_open.tooltip": "Ze analyzed matey list vill show on zis canvas or by pushing the %s barrel!",
+    "female_gender_mod.always_show_list.always.tooltip": "Ze analyzed mateys will always sho'",
+
+    "female_gender_mod.wardrobe.title": "Comrade Wildfaiah's tit mod",
+    "female_gender_mod.breast_customization.tab_customization": "Tit Wrench",
+    "female_gender_mod.breast_customization.tab_physics": "Tit Boing-Boing!!!",
+    "female_gender_mod.breast_customization.tab_miscellaneous": "Ze Barrel!",
+
+    "female_gender_mod.breast_customization.presets.add_new": "New tit preset...",
+    "female_gender_mod.breast_customization.presets.delete": "No tit!!",
+
+    "female_gender_mod.wardrobe.slider.breast_size": "Tit Awooga!: %s%%",
+    "female_gender_mod.wardrobe.slider.separation": "Tit Fresh Air Space: %s",
+    "female_gender_mod.wardrobe.slider.height": "Tit Altitude: %s",
+    "female_gender_mod.wardrobe.slider.depth": "Tit Depth: %s",
+    "female_gender_mod.wardrobe.slider.rotation": "Tit tilt: %s°",
+    "female_gender_mod.slider.voice_pitch": "Wohman Voice Pitch: %s%%",
+
+    "female_gender_mod.appearance_settings.title": "Ze Matey Appearance",
+    "female_gender_mod.char_settings.title": "Character Settings OLD",
+    "female_gender_mod.char_settings.physics": "Tit Boing-Boing action!: %s",
+
+    "female_gender_mod.char_settings.override_armor_physics": "Tit Boing-Boings in armor: %s",
+    "female_gender_mod.tooltip.override_armor_physics.line1": "Ze tit shall remain free even under ze constraints of matey attire!",
+    "female_gender_mod.tooltip.override_armor_physics.line2": "Zis is for custom matey attire zat iz minimal or non-existent, usually added via image barrels.",
+
+    "female_gender_mod.char_settings.hide_in_armor": "Hide ze tit in matey attire: %s",
+    "female_gender_mod.char_settings.hurt_sounds": "Wohman Noises: %s",
+    "female_gender_mod.tooltip.hurt_sounds": "Ze matey will grunt like ze wohman if ze gender is set as 'Wohman' or 'Unidentified'",
+
+    "female_gender_mod.breast_customization.dual_physics": "Ze tits disconnected!: %s",
+
+    "female_gender_mod.label.female": "Wohman",
+    "female_gender_mod.label.male": "Man",
+    "female_gender_mod.label.other": "Unidentified",
+
+    "female_gender_mod.label.enabled": "Arr! Yas!",
+    "female_gender_mod.label.disabled": "Arrrgh! Nah!",
+    "female_gender_mod.label.on": "Yah",
+    "female_gender_mod.label.off": "Nah",
+    "female_gender_mod.label.with_creator": "Matey, you're aboard with ze creator!",
+    "female_gender_mod.label.with_contributor": "Matey, you're aboard with a fellow comrade of ze creator!",
+    "female_gender_mod.label.with_both": "Arrrgh! Ze creator and a comrade of her's are aboard!",
+
+    "female_gender_mod.slider.bounce": "Ze tit Boing-Boings harder: %s%%",
+    "female_gender_mod.slider.floppy": "Ze tit Boing-Boings faster: %s%%",
+
+    "female_gender_mod.cancer_awareness.title": "Aye matey! It's ze breast cancer awareness month!",
+
+
+
+
+
+
+
+
+
+    "female_gender_mod.details.next_page": "Next Book",
+    "female_gender_mod.details.prev_page": "Prev Boom"
+}
